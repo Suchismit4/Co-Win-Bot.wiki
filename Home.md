@@ -1,5 +1,5 @@
 # **Wiki for the Co-Win Bot**
-### Resource Maintained by _[Atendimento2005](https://github.com/Atendimento2005)_ and Suchismit4
+### Resource Maintained by [Atendimento2005](https://github.com/Atendimento2005) and [Suchismit4](https://github.com/Suchismit4)
 
 Warning: This app is only for educational purposes.
 
@@ -21,6 +21,9 @@ Yes, the bot does get updated
 
 ### **Okay where can I get started?**
 Head over to the QuickStart guide located here.
+
+### **What language is the bot coded in?**
+Python
 
 
 The bot is frequently updated and maintained. If any errors please make an issue message in github.
