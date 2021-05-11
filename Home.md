@@ -25,6 +25,8 @@ Head over to the QuickStart guide located here.
 ### **What language is the bot coded in?**
 Python
 
+
+### **Flow of data (flow chart)**
 ![Flow chart](https://i.imgur.com/m2syowH.png)
 
 The bot is frequently updated and maintained. If any errors please make an issue message in github.
