@@ -1,4 +1,4 @@
-**# Wiki for the Co-Win Bot**
+# **Wiki for the Co-Win Bot**
 ### Resource Maintained by _[Atendimento2005](https://github.com/Atendimento2005)_ and Suchismit4
 
 Warning: This app is only for educational purposes.
