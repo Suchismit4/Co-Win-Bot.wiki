@@ -11,7 +11,7 @@ Warning: This app is only for educational purposes.
 Users who only have 1 member registered on the site and do not have an appointment scheduled can use this application.
 
 ### **Is this safe?**
-The Bot is safe to use but is an unethical practice to bot a website. It is highly discouraging but tough times call for tough measures.
+The Bot is safe to use but is an unethical practice to bot a website. It is highly discouraging.
 
 ### **Does the Bot get updated?**
 Yes, the bot does get updated
